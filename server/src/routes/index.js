@@ -1,0 +1,40 @@
+import authRoutes from "./auth.routes.js";
+import documentRoutes from "./documents.routes.js";
+import driverRoutes from "./drivers.routes.js";
+import expenseRoutes from "./expenses.routes.js";
+import fuelRoutes from "./fuel.routes.js";
+import healthRoutes from "./health.routes.js";
+import invoiceRoutes from "./invoices.routes.js";
+import loadRoutes from "./loads.routes.js";
+import locationRoutes from "./locations.routes.js";
+import maintenanceRoutes from "./maintenance.routes.js";
+import partnerRoutes from "./partners.routes.js";
+import paymentRoutes from "./payments.routes.js";
+import reportRoutes from "./reports.routes.js";
+import searchRoutes from "./search.routes.js";
+import trailerRoutes from "./trailers.routes.js";
+import truckRoutes from "./trucks.routes.js";
+import userRoutes from "./users.routes.js";
+import express from "express";
+
+const router = express.Router();
+
+router.use("/auth", authRoutes);
+router.use("/documents", documentRoutes);
+router.use("/drivers", driverRoutes);
+router.use("/expenses", expenseRoutes);
+router.use("/fuel", fuelRoutes);
+router.use("/health", healthRoutes);
+router.use("/invoices", invoiceRoutes);
+router.use("/loads", loadRoutes);
+router.use("/locations", locationRoutes);
+router.use("/maintenance", maintenanceRoutes);
+router.use("/partners", partnerRoutes);
+router.use("/payments", paymentRoutes);
+router.use("/reports", reportRoutes);
+router.use("/search", searchRoutes);
+router.use("/trailers", trailerRoutes);
+router.use("/trucks", truckRoutes);
+router.use("/users", userRoutes);
+
+export default router;
